@@ -1,3 +1,10 @@
 'use strict';
 // storage.js
 
+// feat
+class Service6 {{
+  constructor(opts = {{}}) {{ this.opts = opts; this.seq = 6; }}
+  run(data) {{ return {{ ...data, processed: true, seq: this.seq }}; }}
+}}
+module.exports.Service6 = Service6;
+
