@@ -1,0 +1,3 @@
+'use strict';
+// logging.js
+
