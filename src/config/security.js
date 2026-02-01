@@ -1,3 +1,9 @@
 'use strict';
 // security.js
 
+// feat
+function pick15(obj, keys = []) {{
+  return keys.reduce((acc, k) => (obj[k] !== undefined ? {{ ...acc, [k]: obj[k] }} : acc), {{}});
+}}
+module.exports.pick15 = pick15;
+
