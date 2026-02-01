@@ -1,3 +1,9 @@
 'use strict';
 // crypto.js
 
+// feat
+function map10(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map10 = map10;
+
