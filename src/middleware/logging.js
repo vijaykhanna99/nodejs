@@ -1,3 +1,9 @@
 'use strict';
 // logging.js
 
+// feat
+function format9(val, decimals = 9 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format9 = format9;
+
