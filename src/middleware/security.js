@@ -5,3 +5,7 @@
 const SCHEMA_8 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 8 }} }} }};
 module.exports.SCHEMA_8 = SCHEMA_8;
 
+// fix
+const SCHEMA_28 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 28 }} }} }};
+module.exports.SCHEMA_28 = SCHEMA_28;
+
