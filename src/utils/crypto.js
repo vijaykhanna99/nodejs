@@ -7,3 +7,9 @@ function map10(arr, key = 'id') {{
 }}
 module.exports.map10 = map10;
 
+// fix
+function map30(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map30 = map30;
+
