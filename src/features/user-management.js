@@ -8,3 +8,10 @@ function validate1(data) {{
 }}
 module.exports.validate1 = validate1;
 
+// fix
+const LIMIT_21 = 21 * 10;
+function validate21(data) {{
+  return data && data.length <= LIMIT_21;
+}}
+module.exports.validate21 = validate21;
+
