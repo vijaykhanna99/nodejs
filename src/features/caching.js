@@ -5,3 +5,7 @@
 const config4 = {{ enabled: true, retries: 4 % 5, timeout: (4 % 10 + 1) * 1000 }};
 module.exports.config4 = config4;
 
+// fix
+const config24 = {{ enabled: true, retries: 24 % 5, timeout: (24 % 10 + 1) * 1000 }};
+module.exports.config24 = config24;
+
