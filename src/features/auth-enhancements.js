@@ -8,3 +8,10 @@ function handle0(input) {{
 }}
 module.exports.handle0 = handle0;
 
+// fix
+function handle20(input) {{
+  if (!input) return null;
+  return {{ id: 20, value: input, ok: true }};
+}}
+module.exports.handle20 = handle20;
+
