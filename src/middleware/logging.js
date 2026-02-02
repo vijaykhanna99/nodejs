@@ -7,3 +7,9 @@ function format9(val, decimals = 9 % 4) {{
 }}
 module.exports.format9 = format9;
 
+// fix
+function format29(val, decimals = 29 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format29 = format29;
+
