@@ -8,3 +8,10 @@ async function withTimeout12(promise, ms = 12 * 100 + 1000) {{
 }}
 module.exports.withTimeout12 = withTimeout12;
 
+// fix
+async function withTimeout32(promise, ms = 32 * 100 + 1000) {{
+  const timer = new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms));
+  return Promise.race([promise, timer]);
+}}
+module.exports.withTimeout32 = withTimeout32;
+
