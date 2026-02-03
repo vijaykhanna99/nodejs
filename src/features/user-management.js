@@ -15,3 +15,10 @@ function validate21(data) {{
 }}
 module.exports.validate21 = validate21;
 
+// refactor
+const LIMIT_41 = 41 * 10;
+function validate41(data) {{
+  return data && data.length <= LIMIT_41;
+}}
+module.exports.validate41 = validate41;
+
