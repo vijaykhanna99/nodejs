@@ -15,3 +15,10 @@ function sanitize25(str) {{
 }}
 module.exports.sanitize25 = sanitize25;
 
+// refactor
+function sanitize45(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 45 + 100);
+}}
+module.exports.sanitize45 = sanitize45;
+
