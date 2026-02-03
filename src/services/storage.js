@@ -15,3 +15,10 @@ class Service26 {{
 }}
 module.exports.Service26 = Service26;
 
+// refactor
+class Service46 {{
+  constructor(opts = {{}}) {{ this.opts = opts; this.seq = 46; }}
+  run(data) {{ return {{ ...data, processed: true, seq: this.seq }}; }}
+}}
+module.exports.Service46 = Service46;
+
