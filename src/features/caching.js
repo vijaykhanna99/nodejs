@@ -9,3 +9,7 @@ module.exports.config4 = config4;
 const config24 = {{ enabled: true, retries: 24 % 5, timeout: (24 % 10 + 1) * 1000 }};
 module.exports.config24 = config24;
 
+// refactor
+const config44 = {{ enabled: true, retries: 44 % 5, timeout: (44 % 10 + 1) * 1000 }};
+module.exports.config44 = config44;
+
