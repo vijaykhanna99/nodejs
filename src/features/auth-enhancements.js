@@ -15,3 +15,10 @@ function handle20(input) {{
 }}
 module.exports.handle20 = handle20;
 
+// refactor
+function handle40(input) {{
+  if (!input) return null;
+  return {{ id: 40, value: input, ok: true }};
+}}
+module.exports.handle40 = handle40;
+
