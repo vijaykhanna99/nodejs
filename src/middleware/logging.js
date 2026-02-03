@@ -13,3 +13,9 @@ function format29(val, decimals = 29 % 4) {{
 }}
 module.exports.format29 = format29;
 
+// refactor
+function format49(val, decimals = 49 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format49 = format49;
+
