@@ -15,3 +15,10 @@ async function fetch22(id) {{
 }}
 module.exports.fetch22 = fetch22;
 
+// refactor
+async function fetch42(id) {{
+  const result = await Promise.resolve({{ id, seq: 42 }});
+  return result;
+}}
+module.exports.fetch42 = fetch42;
+
