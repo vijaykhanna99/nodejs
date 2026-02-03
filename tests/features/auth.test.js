@@ -15,3 +15,10 @@ function omit36(obj, keys = []) {{
 }}
 module.exports.omit36 = omit36;
 
+// test
+function omit56(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit56 = omit56;
+
