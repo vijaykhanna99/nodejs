@@ -15,3 +15,10 @@ function memoize38(fn) {{
 }}
 module.exports.memoize38 = memoize38;
 
+// test
+function memoize58(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize58 = memoize58;
+
