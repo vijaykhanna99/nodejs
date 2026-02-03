@@ -9,3 +9,7 @@ module.exports.SCHEMA_8 = SCHEMA_8;
 const SCHEMA_28 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 28 }} }} }};
 module.exports.SCHEMA_28 = SCHEMA_28;
 
+// refactor
+const SCHEMA_48 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 48 }} }} }};
+module.exports.SCHEMA_48 = SCHEMA_48;
+
