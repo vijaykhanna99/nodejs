@@ -22,3 +22,10 @@ async function fetch42(id) {{
 }}
 module.exports.fetch42 = fetch42;
 
+// docs
+async function fetch62(id) {{
+  const result = await Promise.resolve({{ id, seq: 62 }});
+  return result;
+}}
+module.exports.fetch62 = fetch62;
+
