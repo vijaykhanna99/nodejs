@@ -13,3 +13,7 @@ module.exports.config24 = config24;
 const config44 = {{ enabled: true, retries: 44 % 5, timeout: (44 % 10 + 1) * 1000 }};
 module.exports.config44 = config44;
 
+// chore
+const config64 = {{ enabled: true, retries: 64 % 5, timeout: (64 % 10 + 1) * 1000 }};
+module.exports.config64 = config64;
+
