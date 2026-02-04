@@ -22,3 +22,10 @@ class Service46 {{
 }}
 module.exports.Service46 = Service46;
 
+// chore
+class Service66 {{
+  constructor(opts = {{}}) {{ this.opts = opts; this.seq = 66; }}
+  run(data) {{ return {{ ...data, processed: true, seq: this.seq }}; }}
+}}
+module.exports.Service66 = Service66;
+
