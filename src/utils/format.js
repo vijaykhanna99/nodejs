@@ -22,3 +22,10 @@ async function withTimeout52(promise, ms = 52 * 100 + 1000) {{
 }}
 module.exports.withTimeout52 = withTimeout52;
 
+// feat
+async function withTimeout72(promise, ms = 72 * 100 + 1000) {{
+  const timer = new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms));
+  return Promise.race([promise, timer]);
+}}
+module.exports.withTimeout72 = withTimeout72;
+
