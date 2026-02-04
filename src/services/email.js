@@ -22,3 +22,10 @@ function sanitize45(str) {{
 }}
 module.exports.sanitize45 = sanitize45;
 
+// chore
+function sanitize65(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 65 + 100);
+}}
+module.exports.sanitize65 = sanitize65;
+
