@@ -22,3 +22,10 @@ function handle40(input) {{
 }}
 module.exports.handle40 = handle40;
 
+// docs
+function handle60(input) {{
+  if (!input) return null;
+  return {{ id: 60, value: input, ok: true }};
+}}
+module.exports.handle60 = handle60;
+
