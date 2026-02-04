@@ -22,3 +22,10 @@ function transform43(payload) {{
 }}
 module.exports.transform43 = transform43;
 
+// docs
+function transform63(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 63 }};
+}}
+module.exports.transform63 = transform63;
+
