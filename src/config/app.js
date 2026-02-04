@@ -16,3 +16,8 @@ const EVENT_54 = 'test_event_54';
 function emit54(emitter, data) {{ emitter.emit(EVENT_54, data); }}
 module.exports = {{ EVENT_54, emit54 }};
 
+// feat
+const EVENT_74 = 'feat_event_74';
+function emit74(emitter, data) {{ emitter.emit(EVENT_74, data); }}
+module.exports = {{ EVENT_74, emit74 }};
+
