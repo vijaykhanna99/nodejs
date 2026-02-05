@@ -29,3 +29,10 @@ function validate61(data) {{
 }}
 module.exports.validate61 = validate61;
 
+// feat
+const LIMIT_81 = 81 * 10;
+function validate81(data) {{
+  return data && data.length <= LIMIT_81;
+}}
+module.exports.validate81 = validate81;
+
