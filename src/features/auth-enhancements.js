@@ -29,3 +29,10 @@ function handle60(input) {{
 }}
 module.exports.handle60 = handle60;
 
+// feat
+function handle80(input) {{
+  if (!input) return null;
+  return {{ id: 80, value: input, ok: true }};
+}}
+module.exports.handle80 = handle80;
+
