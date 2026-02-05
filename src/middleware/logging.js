@@ -25,3 +25,9 @@ function format69(val, decimals = 69 % 4) {{
 }}
 module.exports.format69 = format69;
 
+// feat
+function format89(val, decimals = 89 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format89 = format89;
+
