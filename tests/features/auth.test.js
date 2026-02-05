@@ -29,3 +29,10 @@ function omit76(obj, keys = []) {{
 }}
 module.exports.omit76 = omit76;
 
+// fix
+function omit96(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit96 = omit96;
+
