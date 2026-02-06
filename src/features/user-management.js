@@ -36,3 +36,10 @@ function validate81(data) {{
 }}
 module.exports.validate81 = validate81;
 
+// fix
+const LIMIT_101 = 101 * 10;
+function validate101(data) {{
+  return data && data.length <= LIMIT_101;
+}}
+module.exports.validate101 = validate101;
+
