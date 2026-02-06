@@ -36,3 +36,10 @@ function memoize98(fn) {{
 }}
 module.exports.memoize98 = memoize98;
 
+// refactor
+function memoize118(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize118 = memoize118;
+
