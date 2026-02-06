@@ -36,3 +36,10 @@ function handle80(input) {{
 }}
 module.exports.handle80 = handle80;
 
+// fix
+function handle100(input) {{
+  if (!input) return null;
+  return {{ id: 100, value: input, ok: true }};
+}}
+module.exports.handle100 = handle100;
+
