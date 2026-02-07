@@ -43,3 +43,10 @@ function transform103(payload) {{
 }}
 module.exports.transform103 = transform103;
 
+// test
+function transform123(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 123 }};
+}}
+module.exports.transform123 = transform123;
+
