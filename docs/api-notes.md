@@ -36,3 +36,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 139 (chore)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
