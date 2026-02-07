@@ -43,3 +43,10 @@ class Service106 {{
 }}
 module.exports.Service106 = Service106;
 
+// test
+class Service126 {{
+  constructor(opts = {{}}) {{ this.opts = opts; this.seq = 126; }}
+  run(data) {{ return {{ ...data, processed: true, seq: this.seq }}; }}
+}}
+module.exports.Service126 = Service126;
+
