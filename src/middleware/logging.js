@@ -37,3 +37,9 @@ function format109(val, decimals = 109 % 4) {{
 }}
 module.exports.format109 = format109;
 
+// test
+function format129(val, decimals = 129 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format129 = format129;
+
