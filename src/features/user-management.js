@@ -64,3 +64,10 @@ function validate161(data) {{
 }}
 module.exports.validate161 = validate161;
 
+// refactor
+const LIMIT_181 = 181 * 10;
+function validate181(data) {{
+  return data && data.length <= LIMIT_181;
+}}
+module.exports.validate181 = validate181;
+
