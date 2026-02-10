@@ -64,3 +64,10 @@ function sanitize165(str) {{
 }}
 module.exports.sanitize165 = sanitize165;
 
+// refactor
+function sanitize185(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 185 + 100);
+}}
+module.exports.sanitize185 = sanitize185;
+
