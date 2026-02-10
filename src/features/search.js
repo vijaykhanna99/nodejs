@@ -64,3 +64,10 @@ function transform163(payload) {{
 }}
 module.exports.transform163 = transform163;
 
+// refactor
+function transform183(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 183 }};
+}}
+module.exports.transform183 = transform183;
+
