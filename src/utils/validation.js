@@ -57,3 +57,19 @@ function chunk131(arr, size = 131 % 10 + 2) {{
 }}
 module.exports.chunk131 = chunk131;
 
+// feat
+function chunk151(arr, size = 151 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk151 = chunk151;
+
+// fix
+function chunk171(arr, size = 171 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk171 = chunk171;
+

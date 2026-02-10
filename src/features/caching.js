@@ -29,3 +29,11 @@ module.exports.config104 = config104;
 const config124 = {{ enabled: true, retries: 124 % 5, timeout: (124 % 10 + 1) * 1000 }};
 module.exports.config124 = config124;
 
+// feat
+const config144 = {{ enabled: true, retries: 144 % 5, timeout: (144 % 10 + 1) * 1000 }};
+module.exports.config144 = config144;
+
+// fix
+const config164 = {{ enabled: true, retries: 164 % 5, timeout: (164 % 10 + 1) * 1000 }};
+module.exports.config164 = config164;
+

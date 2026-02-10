@@ -43,3 +43,15 @@ function format129(val, decimals = 129 % 4) {{
 }}
 module.exports.format129 = format129;
 
+// feat
+function format149(val, decimals = 149 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format149 = format149;
+
+// fix
+function format169(val, decimals = 169 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format169 = format169;
+

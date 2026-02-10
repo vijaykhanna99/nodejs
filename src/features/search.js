@@ -50,3 +50,17 @@ function transform123(payload) {{
 }}
 module.exports.transform123 = transform123;
 
+// feat
+function transform143(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 143 }};
+}}
+module.exports.transform143 = transform143;
+
+// fix
+function transform163(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 163 }};
+}}
+module.exports.transform163 = transform163;
+

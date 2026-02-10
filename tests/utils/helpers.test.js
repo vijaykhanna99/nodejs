@@ -50,3 +50,17 @@ function memoize138(fn) {{
 }}
 module.exports.memoize138 = memoize138;
 
+// feat
+function memoize158(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize158 = memoize158;
+
+// fix
+function memoize178(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize178 = memoize178;
+

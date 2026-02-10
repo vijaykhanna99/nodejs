@@ -43,3 +43,15 @@ function map130(arr, key = 'id') {{
 }}
 module.exports.map130 = map130;
 
+// feat
+function map150(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map150 = map150;
+
+// fix
+function map170(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map170 = map170;
+

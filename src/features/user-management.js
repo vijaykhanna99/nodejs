@@ -50,3 +50,17 @@ function validate121(data) {{
 }}
 module.exports.validate121 = validate121;
 
+// feat
+const LIMIT_141 = 141 * 10;
+function validate141(data) {{
+  return data && data.length <= LIMIT_141;
+}}
+module.exports.validate141 = validate141;
+
+// fix
+const LIMIT_161 = 161 * 10;
+function validate161(data) {{
+  return data && data.length <= LIMIT_161;
+}}
+module.exports.validate161 = validate161;
+

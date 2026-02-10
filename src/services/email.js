@@ -50,3 +50,17 @@ function sanitize125(str) {{
 }}
 module.exports.sanitize125 = sanitize125;
 
+// feat
+function sanitize145(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 145 + 100);
+}}
+module.exports.sanitize145 = sanitize145;
+
+// fix
+function sanitize165(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 165 + 100);
+}}
+module.exports.sanitize165 = sanitize165;
+

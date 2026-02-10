@@ -42,3 +42,15 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 159 (feat)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
+## Chore 179 (fix)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+

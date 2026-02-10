@@ -50,3 +50,24 @@ function handle120(input) {{
 }}
 module.exports.handle120 = handle120;
 
+// feat
+function handle140(input) {{
+  if (!input) return null;
+  return {{ id: 140, value: input, ok: true }};
+}}
+module.exports.handle140 = handle140;
+
+// fix
+function handle160(input) {{
+  if (!input) return null;
+  return {{ id: 160, value: input, ok: true }};
+}}
+module.exports.handle160 = handle160;
+
+// refactor
+function handle180(input) {{
+  if (!input) return null;
+  return {{ id: 180, value: input, ok: true }};
+}}
+module.exports.handle180 = handle180;
+

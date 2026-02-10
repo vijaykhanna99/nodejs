@@ -50,3 +50,17 @@ function omit136(obj, keys = []) {{
 }}
 module.exports.omit136 = omit136;
 
+// feat
+function omit156(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit156 = omit156;
+
+// fix
+function omit176(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit176 = omit176;
+
