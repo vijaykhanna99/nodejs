@@ -55,3 +55,9 @@ function format169(val, decimals = 169 % 4) {{
 }}
 module.exports.format169 = format169;
 
+// refactor
+function format189(val, decimals = 189 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format189 = format189;
+
