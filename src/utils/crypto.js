@@ -55,3 +55,9 @@ function map170(arr, key = 'id') {{
 }}
 module.exports.map170 = map170;
 
+// test
+function map190(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map190 = map190;
+
