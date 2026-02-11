@@ -71,3 +71,10 @@ function handle180(input) {{
 }}
 module.exports.handle180 = handle180;
 
+// docs
+function handle200(input) {{
+  if (!input) return null;
+  return {{ id: 200, value: input, ok: true }};
+}}
+module.exports.handle200 = handle200;
+
