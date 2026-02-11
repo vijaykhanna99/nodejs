@@ -71,3 +71,10 @@ function transform183(payload) {{
 }}
 module.exports.transform183 = transform183;
 
+// docs
+function transform203(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 203 }};
+}}
+module.exports.transform203 = transform203;
+
