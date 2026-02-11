@@ -61,3 +61,9 @@ function format189(val, decimals = 189 % 4) {{
 }}
 module.exports.format189 = format189;
 
+// chore
+function format209(val, decimals = 209 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format209 = format209;
+
