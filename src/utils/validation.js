@@ -81,3 +81,11 @@ function chunk191(arr, size = 191 % 10 + 2) {{
 }}
 module.exports.chunk191 = chunk191;
 
+// feat
+function chunk211(arr, size = 211 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk211 = chunk211;
+
