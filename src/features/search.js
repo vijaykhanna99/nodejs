@@ -78,3 +78,10 @@ function transform203(payload) {{
 }}
 module.exports.transform203 = transform203;
 
+// feat
+function transform223(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 223 }};
+}}
+module.exports.transform223 = transform223;
+
