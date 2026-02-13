@@ -85,3 +85,10 @@ async function withTimeout232(promise, ms = 232 * 100 + 1000) {{
 }}
 module.exports.withTimeout232 = withTimeout232;
 
+// refactor
+async function withTimeout252(promise, ms = 252 * 100 + 1000) {{
+  const timer = new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms));
+  return Promise.race([promise, timer]);
+}}
+module.exports.withTimeout252 = withTimeout252;
+
