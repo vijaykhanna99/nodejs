@@ -85,3 +85,10 @@ function handle220(input) {{
 }}
 module.exports.handle220 = handle220;
 
+// fix
+function handle240(input) {{
+  if (!input) return null;
+  return {{ id: 240, value: input, ok: true }};
+}}
+module.exports.handle240 = handle240;
+
