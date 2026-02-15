@@ -92,3 +92,10 @@ function memoize258(fn) {{
 }}
 module.exports.memoize258 = memoize258;
 
+// chore
+function memoize278(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize278 = memoize278;
+

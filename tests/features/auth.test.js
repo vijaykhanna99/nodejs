@@ -92,3 +92,10 @@ function omit256(obj, keys = []) {{
 }}
 module.exports.omit256 = omit256;
 
+// chore
+function omit276(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit276 = omit276;
+

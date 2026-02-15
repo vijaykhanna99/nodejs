@@ -92,3 +92,10 @@ function transform243(payload) {{
 }}
 module.exports.transform243 = transform243;
 
+// test
+function transform263(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 263 }};
+}}
+module.exports.transform263 = transform263;
+

@@ -92,3 +92,17 @@ function handle240(input) {{
 }}
 module.exports.handle240 = handle240;
 
+// test
+function handle260(input) {{
+  if (!input) return null;
+  return {{ id: 260, value: input, ok: true }};
+}}
+module.exports.handle260 = handle260;
+
+// feat
+function handle280(input) {{
+  if (!input) return null;
+  return {{ id: 280, value: input, ok: true }};
+}}
+module.exports.handle280 = handle280;
+
