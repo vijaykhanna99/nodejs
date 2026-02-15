@@ -85,3 +85,9 @@ function map270(arr, key = 'id') {{
 }}
 module.exports.map270 = map270;
 
+// feat
+function map290(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map290 = map290;
+
