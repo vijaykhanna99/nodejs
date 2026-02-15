@@ -84,3 +84,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 299 (feat)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
