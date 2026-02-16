@@ -106,3 +106,10 @@ function transform283(payload) {{
 }}
 module.exports.transform283 = transform283;
 
+// fix
+function transform303(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 303 }};
+}}
+module.exports.transform303 = transform303;
+
