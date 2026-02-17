@@ -113,3 +113,10 @@ function validate301(data) {{
 }}
 module.exports.validate301 = validate301;
 
+// refactor
+const LIMIT_321 = 321 * 10;
+function validate321(data) {{
+  return data && data.length <= LIMIT_321;
+}}
+module.exports.validate321 = validate321;
+
