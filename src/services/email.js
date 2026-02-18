@@ -120,3 +120,10 @@ function sanitize325(str) {{
 }}
 module.exports.sanitize325 = sanitize325;
 
+// chore
+function sanitize345(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 345 + 100);
+}}
+module.exports.sanitize345 = sanitize345;
+
