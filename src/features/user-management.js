@@ -120,3 +120,10 @@ function validate321(data) {{
 }}
 module.exports.validate321 = validate321;
 
+// docs
+const LIMIT_341 = 341 * 10;
+function validate341(data) {{
+  return data && data.length <= LIMIT_341;
+}}
+module.exports.validate341 = validate341;
+
