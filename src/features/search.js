@@ -120,3 +120,10 @@ function transform323(payload) {{
 }}
 module.exports.transform323 = transform323;
 
+// docs
+function transform343(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 343 }};
+}}
+module.exports.transform343 = transform343;
+
