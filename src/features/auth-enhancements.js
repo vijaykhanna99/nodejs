@@ -120,3 +120,10 @@ function handle320(input) {{
 }}
 module.exports.handle320 = handle320;
 
+// docs
+function handle340(input) {{
+  if (!input) return null;
+  return {{ id: 340, value: input, ok: true }};
+}}
+module.exports.handle340 = handle340;
+
