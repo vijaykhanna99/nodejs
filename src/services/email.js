@@ -127,3 +127,10 @@ function sanitize345(str) {{
 }}
 module.exports.sanitize345 = sanitize345;
 
+// feat
+function sanitize365(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 365 + 100);
+}}
+module.exports.sanitize365 = sanitize365;
+
