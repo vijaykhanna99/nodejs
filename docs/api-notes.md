@@ -108,3 +108,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 379 (fix)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
