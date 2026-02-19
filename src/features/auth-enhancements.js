@@ -127,3 +127,10 @@ function handle340(input) {{
 }}
 module.exports.handle340 = handle340;
 
+// feat
+function handle360(input) {{
+  if (!input) return null;
+  return {{ id: 360, value: input, ok: true }};
+}}
+module.exports.handle360 = handle360;
+
