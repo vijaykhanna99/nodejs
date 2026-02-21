@@ -141,3 +141,10 @@ function transform383(payload) {{
 }}
 module.exports.transform383 = transform383;
 
+// test
+function transform403(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 403 }};
+}}
+module.exports.transform403 = transform403;
+
