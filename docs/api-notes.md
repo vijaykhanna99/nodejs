@@ -114,3 +114,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 399 (refactor)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+

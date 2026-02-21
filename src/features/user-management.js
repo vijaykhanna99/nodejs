@@ -134,3 +134,10 @@ function validate361(data) {{
 }}
 module.exports.validate361 = validate361;
 
+// fix
+const LIMIT_381 = 381 * 10;
+function validate381(data) {{
+  return data && data.length <= LIMIT_381;
+}}
+module.exports.validate381 = validate381;
+

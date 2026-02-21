@@ -134,3 +134,17 @@ function handle360(input) {{
 }}
 module.exports.handle360 = handle360;
 
+// fix
+function handle380(input) {{
+  if (!input) return null;
+  return {{ id: 380, value: input, ok: true }};
+}}
+module.exports.handle380 = handle380;
+
+// test
+function handle400(input) {{
+  if (!input) return null;
+  return {{ id: 400, value: input, ok: true }};
+}}
+module.exports.handle400 = handle400;
+

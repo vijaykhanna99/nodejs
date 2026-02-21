@@ -134,3 +134,10 @@ function sanitize365(str) {{
 }}
 module.exports.sanitize365 = sanitize365;
 
+// fix
+function sanitize385(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 385 + 100);
+}}
+module.exports.sanitize385 = sanitize385;
+

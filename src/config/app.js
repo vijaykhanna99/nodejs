@@ -96,3 +96,8 @@ const EVENT_374 = 'fix_event_374';
 function emit374(emitter, data) {{ emitter.emit(EVENT_374, data); }}
 module.exports = {{ EVENT_374, emit374 }};
 
+// refactor
+const EVENT_394 = 'refactor_event_394';
+function emit394(emitter, data) {{ emitter.emit(EVENT_394, data); }}
+module.exports = {{ EVENT_394, emit394 }};
+
