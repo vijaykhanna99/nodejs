@@ -141,3 +141,10 @@ function sanitize385(str) {{
 }}
 module.exports.sanitize385 = sanitize385;
 
+// test
+function sanitize405(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 405 + 100);
+}}
+module.exports.sanitize405 = sanitize405;
+
