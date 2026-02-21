@@ -81,3 +81,7 @@ module.exports.config364 = config364;
 const config384 = {{ enabled: true, retries: 384 % 5, timeout: (384 % 10 + 1) * 1000 }};
 module.exports.config384 = config384;
 
+// test
+const config404 = {{ enabled: true, retries: 404 % 5, timeout: (404 % 10 + 1) * 1000 }};
+module.exports.config404 = config404;
+
