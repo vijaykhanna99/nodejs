@@ -148,3 +148,10 @@ function validate401(data) {{
 }}
 module.exports.validate401 = validate401;
 
+// feat
+const LIMIT_421 = 421 * 10;
+function validate421(data) {{
+  return data && data.length <= LIMIT_421;
+}}
+module.exports.validate421 = validate421;
+
