@@ -148,3 +148,10 @@ function handle400(input) {{
 }}
 module.exports.handle400 = handle400;
 
+// feat
+function handle420(input) {{
+  if (!input) return null;
+  return {{ id: 420, value: input, ok: true }};
+}}
+module.exports.handle420 = handle420;
+
