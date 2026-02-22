@@ -148,3 +148,10 @@ function transform403(payload) {{
 }}
 module.exports.transform403 = transform403;
 
+// feat
+function transform423(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 423 }};
+}}
+module.exports.transform423 = transform423;
+
