@@ -132,3 +132,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 459 (fix)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
