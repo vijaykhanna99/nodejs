@@ -155,3 +155,10 @@ function transform423(payload) {{
 }}
 module.exports.transform423 = transform423;
 
+// fix
+function transform443(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 443 }};
+}}
+module.exports.transform443 = transform443;
+
