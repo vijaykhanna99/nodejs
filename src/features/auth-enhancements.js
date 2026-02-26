@@ -169,3 +169,17 @@ function handle460(input) {{
 }}
 module.exports.handle460 = handle460;
 
+// docs
+function handle480(input) {{
+  if (!input) return null;
+  return {{ id: 480, value: input, ok: true }};
+}}
+module.exports.handle480 = handle480;
+
+// feat
+function handle500(input) {{
+  if (!input) return null;
+  return {{ id: 500, value: input, ok: true }};
+}}
+module.exports.handle500 = handle500;
+

@@ -169,3 +169,10 @@ function sanitize465(str) {{
 }}
 module.exports.sanitize465 = sanitize465;
 
+// chore
+function sanitize485(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 485 + 100);
+}}
+module.exports.sanitize485 = sanitize485;
+

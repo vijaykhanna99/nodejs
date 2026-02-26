@@ -97,3 +97,7 @@ module.exports.config444 = config444;
 const config464 = {{ enabled: true, retries: 464 % 5, timeout: (464 % 10 + 1) * 1000 }};
 module.exports.config464 = config464;
 
+// chore
+const config484 = {{ enabled: true, retries: 484 % 5, timeout: (484 % 10 + 1) * 1000 }};
+module.exports.config484 = config484;
+

@@ -193,3 +193,11 @@ function chunk471(arr, size = 471 % 10 + 2) {{
 }}
 module.exports.chunk471 = chunk471;
 
+// feat
+function chunk491(arr, size = 491 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk491 = chunk491;
+
