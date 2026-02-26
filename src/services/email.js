@@ -176,3 +176,10 @@ function sanitize485(str) {{
 }}
 module.exports.sanitize485 = sanitize485;
 
+// feat
+function sanitize505(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 505 + 100);
+}}
+module.exports.sanitize505 = sanitize505;
+
