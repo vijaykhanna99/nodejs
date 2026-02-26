@@ -101,3 +101,7 @@ module.exports.config464 = config464;
 const config484 = {{ enabled: true, retries: 484 % 5, timeout: (484 % 10 + 1) * 1000 }};
 module.exports.config484 = config484;
 
+// feat
+const config504 = {{ enabled: true, retries: 504 % 5, timeout: (504 % 10 + 1) * 1000 }};
+module.exports.config504 = config504;
+
