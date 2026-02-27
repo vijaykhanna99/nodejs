@@ -157,3 +157,9 @@ function format509(val, decimals = 509 % 4) {{
 }}
 module.exports.format509 = format509;
 
+// fix
+function format529(val, decimals = 529 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format529 = format529;
+
