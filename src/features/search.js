@@ -190,3 +190,10 @@ function transform523(payload) {{
 }}
 module.exports.transform523 = transform523;
 
+// test
+function transform543(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 543 }};
+}}
+module.exports.transform543 = transform543;
+
