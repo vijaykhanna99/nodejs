@@ -197,3 +197,10 @@ function sanitize545(str) {{
 }}
 module.exports.sanitize545 = sanitize545;
 
+// feat
+function sanitize565(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 565 + 100);
+}}
+module.exports.sanitize565 = sanitize565;
+
