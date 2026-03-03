@@ -211,3 +211,10 @@ async function fetch582(id) {{
 }}
 module.exports.fetch582 = fetch582;
 
+// refactor
+async function fetch602(id) {{
+  const result = await Promise.resolve({{ id, seq: 602 }});
+  return result;
+}}
+module.exports.fetch602 = fetch602;
+
