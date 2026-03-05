@@ -225,3 +225,10 @@ function sanitize625(str) {{
 }}
 module.exports.sanitize625 = sanitize625;
 
+// feat
+function sanitize645(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 645 + 100);
+}}
+module.exports.sanitize645 = sanitize645;
+
