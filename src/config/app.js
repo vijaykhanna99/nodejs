@@ -161,3 +161,8 @@ const EVENT_634 = 'feat_event_634';
 function emit634(emitter, data) {{ emitter.emit(EVENT_634, data); }}
 module.exports = {{ EVENT_634, emit634 }};
 
+// fix
+const EVENT_654 = 'fix_event_654';
+function emit654(emitter, data) {{ emitter.emit(EVENT_654, data); }}
+module.exports = {{ EVENT_654, emit654 }};
+
