@@ -199,3 +199,9 @@ function format649(val, decimals = 649 % 4) {{
 }}
 module.exports.format649 = format649;
 
+// fix
+function format669(val, decimals = 669 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format669 = format669;
+
