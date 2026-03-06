@@ -199,3 +199,9 @@ function map650(arr, key = 'id') {{
 }}
 module.exports.map650 = map650;
 
+// refactor
+function map670(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map670 = map670;
+
