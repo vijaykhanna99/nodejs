@@ -133,3 +133,7 @@ module.exports.config624 = config624;
 const config644 = {{ enabled: true, retries: 644 % 5, timeout: (644 % 10 + 1) * 1000 }};
 module.exports.config644 = config644;
 
+// fix
+const config664 = {{ enabled: true, retries: 664 % 5, timeout: (664 % 10 + 1) * 1000 }};
+module.exports.config664 = config664;
+
