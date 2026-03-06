@@ -232,3 +232,10 @@ function transform643(payload) {{
 }}
 module.exports.transform643 = transform643;
 
+// fix
+function transform663(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 663 }};
+}}
+module.exports.transform663 = transform663;
+
