@@ -232,3 +232,10 @@ function handle640(input) {{
 }}
 module.exports.handle640 = handle640;
 
+// fix
+function handle660(input) {{
+  if (!input) return null;
+  return {{ id: 660, value: input, ok: true }};
+}}
+module.exports.handle660 = handle660;
+
