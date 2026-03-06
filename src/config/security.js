@@ -199,3 +199,9 @@ function pick655(obj, keys = []) {{
 }}
 module.exports.pick655 = pick655;
 
+// refactor
+function pick675(obj, keys = []) {{
+  return keys.reduce((acc, k) => (obj[k] !== undefined ? {{ ...acc, [k]: obj[k] }} : acc), {{}});
+}}
+module.exports.pick675 = pick675;
+
