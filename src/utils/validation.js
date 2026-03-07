@@ -273,3 +273,11 @@ function chunk671(arr, size = 671 % 10 + 2) {{
 }}
 module.exports.chunk671 = chunk671;
 
+// docs
+function chunk691(arr, size = 691 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk691 = chunk691;
+
