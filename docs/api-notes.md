@@ -204,3 +204,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 699 (chore)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
