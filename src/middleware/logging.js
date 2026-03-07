@@ -205,3 +205,9 @@ function format669(val, decimals = 669 % 4) {{
 }}
 module.exports.format669 = format669;
 
+// test
+function format689(val, decimals = 689 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format689 = format689;
+
