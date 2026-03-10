@@ -260,3 +260,10 @@ function transform723(payload) {{
 }}
 module.exports.transform723 = transform723;
 
+// refactor
+function transform743(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 743 }};
+}}
+module.exports.transform743 = transform743;
+
