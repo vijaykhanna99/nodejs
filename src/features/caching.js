@@ -149,3 +149,7 @@ module.exports.config704 = config704;
 const config724 = {{ enabled: true, retries: 724 % 5, timeout: (724 % 10 + 1) * 1000 }};
 module.exports.config724 = config724;
 
+// refactor
+const config744 = {{ enabled: true, retries: 744 % 5, timeout: (744 % 10 + 1) * 1000 }};
+module.exports.config744 = config744;
+
