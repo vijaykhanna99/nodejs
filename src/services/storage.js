@@ -260,3 +260,10 @@ class Service726 {{
 }}
 module.exports.Service726 = Service726;
 
+// refactor
+class Service746 {{
+  constructor(opts = {{}}) {{ this.opts = opts; this.seq = 746; }}
+  run(data) {{ return {{ ...data, processed: true, seq: this.seq }}; }}
+}}
+module.exports.Service746 = Service746;
+
