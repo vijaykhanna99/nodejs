@@ -235,3 +235,9 @@ function map770(arr, key = 'id') {{
 }}
 module.exports.map770 = map770;
 
+// fix
+function map790(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map790 = map790;
+
