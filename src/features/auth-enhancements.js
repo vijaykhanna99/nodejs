@@ -281,3 +281,10 @@ function handle780(input) {{
 }}
 module.exports.handle780 = handle780;
 
+// fix
+function handle800(input) {{
+  if (!input) return null;
+  return {{ id: 800, value: input, ok: true }};
+}}
+module.exports.handle800 = handle800;
+
