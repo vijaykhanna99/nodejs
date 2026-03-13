@@ -281,3 +281,10 @@ function validate781(data) {{
 }}
 module.exports.validate781 = validate781;
 
+// fix
+const LIMIT_801 = 801 * 10;
+function validate801(data) {{
+  return data && data.length <= LIMIT_801;
+}}
+module.exports.validate801 = validate801;
+
