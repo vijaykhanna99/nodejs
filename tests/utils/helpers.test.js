@@ -281,3 +281,10 @@ function memoize798(fn) {{
 }}
 module.exports.memoize798 = memoize798;
 
+// refactor
+function memoize818(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize818 = memoize818;
+
