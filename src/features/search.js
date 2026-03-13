@@ -281,3 +281,10 @@ function transform783(payload) {{
 }}
 module.exports.transform783 = transform783;
 
+// fix
+function transform803(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 803 }};
+}}
+module.exports.transform803 = transform803;
+
