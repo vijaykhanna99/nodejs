@@ -295,3 +295,10 @@ function transform823(payload) {{
 }}
 module.exports.transform823 = transform823;
 
+// feat
+function transform843(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 843 }};
+}}
+module.exports.transform843 = transform843;
+
