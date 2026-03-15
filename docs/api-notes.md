@@ -252,3 +252,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 859 (feat)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
