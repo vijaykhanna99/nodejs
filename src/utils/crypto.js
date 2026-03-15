@@ -253,3 +253,9 @@ function map830(arr, key = 'id') {{
 }}
 module.exports.map830 = map830;
 
+// feat
+function map850(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map850 = map850;
+
