@@ -302,3 +302,10 @@ class Service846 {{
 }}
 module.exports.Service846 = Service846;
 
+// fix
+class Service866 {{
+  constructor(opts = {{}}) {{ this.opts = opts; this.seq = 866; }}
+  run(data) {{ return {{ ...data, processed: true, seq: this.seq }}; }}
+}}
+module.exports.Service866 = Service866;
+
