@@ -302,3 +302,10 @@ function sanitize845(str) {{
 }}
 module.exports.sanitize845 = sanitize845;
 
+// fix
+function sanitize865(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 865 + 100);
+}}
+module.exports.sanitize865 = sanitize865;
+
