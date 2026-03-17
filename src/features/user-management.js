@@ -309,3 +309,10 @@ function validate861(data) {{
 }}
 module.exports.validate861 = validate861;
 
+// refactor
+const LIMIT_881 = 881 * 10;
+function validate881(data) {{
+  return data && data.length <= LIMIT_881;
+}}
+module.exports.validate881 = validate881;
+
