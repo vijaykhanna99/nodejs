@@ -271,3 +271,9 @@ function pick895(obj, keys = []) {{
 }}
 module.exports.pick895 = pick895;
 
+// feat
+function pick915(obj, keys = []) {{
+  return keys.reduce((acc, k) => (obj[k] !== undefined ? {{ ...acc, [k]: obj[k] }} : acc), {{}});
+}}
+module.exports.pick915 = pick915;
+
