@@ -271,3 +271,9 @@ function format889(val, decimals = 889 % 4) {{
 }}
 module.exports.format889 = format889;
 
+// chore
+function format909(val, decimals = 909 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format909 = format909;
+
