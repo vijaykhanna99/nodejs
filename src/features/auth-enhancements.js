@@ -316,3 +316,10 @@ function handle880(input) {{
 }}
 module.exports.handle880 = handle880;
 
+// docs
+function handle900(input) {{
+  if (!input) return null;
+  return {{ id: 900, value: input, ok: true }};
+}}
+module.exports.handle900 = handle900;
+
