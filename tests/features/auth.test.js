@@ -323,3 +323,10 @@ function omit916(obj, keys = []) {{
 }}
 module.exports.omit916 = omit916;
 
+// fix
+function omit936(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit936 = omit936;
+
