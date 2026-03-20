@@ -283,3 +283,9 @@ function format929(val, decimals = 929 % 4) {{
 }}
 module.exports.format929 = format929;
 
+// fix
+function format949(val, decimals = 949 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format949 = format949;
+
