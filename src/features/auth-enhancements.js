@@ -330,3 +330,10 @@ function handle920(input) {{
 }}
 module.exports.handle920 = handle920;
 
+// fix
+function handle940(input) {{
+  if (!input) return null;
+  return {{ id: 940, value: input, ok: true }};
+}}
+module.exports.handle940 = handle940;
+
