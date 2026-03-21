@@ -337,3 +337,10 @@ function transform943(payload) {{
 }}
 module.exports.transform943 = transform943;
 
+// test
+function transform963(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 963 }};
+}}
+module.exports.transform963 = transform963;
+
