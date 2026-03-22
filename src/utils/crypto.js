@@ -295,3 +295,9 @@ function map970(arr, key = 'id') {{
 }}
 module.exports.map970 = map970;
 
+// feat
+function map990(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map990 = map990;
+
