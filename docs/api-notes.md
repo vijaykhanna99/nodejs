@@ -300,3 +300,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1019 (fix)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
