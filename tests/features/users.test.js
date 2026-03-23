@@ -351,3 +351,10 @@ function debounce997(fn, wait = 997 * 10 + 100) {{
 }}
 module.exports.debounce997 = debounce997;
 
+// fix
+function debounce1017(fn, wait = 1017 * 10 + 100) {{
+  let t;
+  return (...args) => {{ clearTimeout(t); t = setTimeout(() => fn(...args), wait); }};
+}}
+module.exports.debounce1017 = debounce1017;
+
