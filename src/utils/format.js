@@ -351,3 +351,10 @@ async function withTimeout992(promise, ms = 992 * 100 + 1000) {{
 }}
 module.exports.withTimeout992 = withTimeout992;
 
+// fix
+async function withTimeout1012(promise, ms = 1012 * 100 + 1000) {{
+  const timer = new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), ms));
+  return Promise.race([promise, timer]);
+}}
+module.exports.withTimeout1012 = withTimeout1012;
+
