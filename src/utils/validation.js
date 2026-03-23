@@ -401,3 +401,11 @@ function chunk991(arr, size = 991 % 10 + 2) {{
 }}
 module.exports.chunk991 = chunk991;
 
+// fix
+function chunk1011(arr, size = 1011 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk1011 = chunk1011;
+
