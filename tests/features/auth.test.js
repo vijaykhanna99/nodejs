@@ -358,3 +358,10 @@ function omit1016(obj, keys = []) {{
 }}
 module.exports.omit1016 = omit1016;
 
+// test
+function omit1036(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit1036 = omit1036;
+
