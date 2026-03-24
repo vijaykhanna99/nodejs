@@ -307,3 +307,9 @@ function map1010(arr, key = 'id') {{
 }}
 module.exports.map1010 = map1010;
 
+// test
+function map1030(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map1030 = map1030;
+
