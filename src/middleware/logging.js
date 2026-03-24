@@ -307,3 +307,9 @@ function format1009(val, decimals = 1009 % 4) {{
 }}
 module.exports.format1009 = format1009;
 
+// refactor
+function format1029(val, decimals = 1029 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format1029 = format1029;
+
