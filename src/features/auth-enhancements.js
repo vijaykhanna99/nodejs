@@ -358,3 +358,10 @@ function handle1000(input) {{
 }}
 module.exports.handle1000 = handle1000;
 
+// refactor
+function handle1020(input) {{
+  if (!input) return null;
+  return {{ id: 1020, value: input, ok: true }};
+}}
+module.exports.handle1020 = handle1020;
+
