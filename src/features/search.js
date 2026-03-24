@@ -358,3 +358,10 @@ function transform1003(payload) {{
 }}
 module.exports.transform1003 = transform1003;
 
+// refactor
+function transform1023(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1023 }};
+}}
+module.exports.transform1023 = transform1023;
+
