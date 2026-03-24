@@ -358,3 +358,10 @@ function sanitize1005(str) {{
 }}
 module.exports.sanitize1005 = sanitize1005;
 
+// refactor
+function sanitize1025(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 1025 + 100);
+}}
+module.exports.sanitize1025 = sanitize1025;
+
