@@ -365,3 +365,10 @@ function transform1023(payload) {{
 }}
 module.exports.transform1023 = transform1023;
 
+// docs
+function transform1043(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1043 }};
+}}
+module.exports.transform1043 = transform1043;
+
