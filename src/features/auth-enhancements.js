@@ -365,3 +365,10 @@ function handle1020(input) {{
 }}
 module.exports.handle1020 = handle1020;
 
+// docs
+function handle1040(input) {{
+  if (!input) return null;
+  return {{ id: 1040, value: input, ok: true }};
+}}
+module.exports.handle1040 = handle1040;
+
