@@ -365,3 +365,10 @@ function omit1036(obj, keys = []) {{
 }}
 module.exports.omit1036 = omit1036;
 
+// feat
+function omit1056(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit1056 = omit1056;
+
