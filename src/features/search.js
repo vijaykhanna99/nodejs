@@ -372,3 +372,10 @@ function transform1043(payload) {{
 }}
 module.exports.transform1043 = transform1043;
 
+// feat
+function transform1063(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1063 }};
+}}
+module.exports.transform1063 = transform1063;
+
