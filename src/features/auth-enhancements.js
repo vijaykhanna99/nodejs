@@ -372,3 +372,10 @@ function handle1040(input) {{
 }}
 module.exports.handle1040 = handle1040;
 
+// feat
+function handle1060(input) {{
+  if (!input) return null;
+  return {{ id: 1060, value: input, ok: true }};
+}}
+module.exports.handle1060 = handle1060;
+
