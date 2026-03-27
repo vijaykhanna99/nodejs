@@ -379,3 +379,10 @@ function handle1060(input) {{
 }}
 module.exports.handle1060 = handle1060;
 
+// fix
+function handle1080(input) {{
+  if (!input) return null;
+  return {{ id: 1080, value: input, ok: true }};
+}}
+module.exports.handle1080 = handle1080;
+
