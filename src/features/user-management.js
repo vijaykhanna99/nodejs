@@ -393,3 +393,10 @@ function validate1101(data) {{
 }}
 module.exports.validate1101 = validate1101;
 
+// feat
+const LIMIT_1121 = 1121 * 10;
+function validate1121(data) {{
+  return data && data.length <= LIMIT_1121;
+}}
+module.exports.validate1121 = validate1121;
+
