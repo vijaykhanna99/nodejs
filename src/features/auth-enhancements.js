@@ -421,3 +421,10 @@ function handle1180(input) {{
 }}
 module.exports.handle1180 = handle1180;
 
+// feat
+function handle1200(input) {{
+  if (!input) return null;
+  return {{ id: 1200, value: input, ok: true }};
+}}
+module.exports.handle1200 = handle1200;
+
