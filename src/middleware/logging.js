@@ -367,3 +367,9 @@ function format1209(val, decimals = 1209 % 4) {{
 }}
 module.exports.format1209 = format1209;
 
+// fix
+function format1229(val, decimals = 1229 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format1229 = format1229;
+
