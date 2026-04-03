@@ -428,3 +428,10 @@ function handle1200(input) {{
 }}
 module.exports.handle1200 = handle1200;
 
+// fix
+function handle1220(input) {{
+  if (!input) return null;
+  return {{ id: 1220, value: input, ok: true }};
+}}
+module.exports.handle1220 = handle1220;
+
