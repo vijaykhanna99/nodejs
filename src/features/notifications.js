@@ -428,3 +428,10 @@ async function fetch1202(id) {{
 }}
 module.exports.fetch1202 = fetch1202;
 
+// fix
+async function fetch1222(id) {{
+  const result = await Promise.resolve({{ id, seq: 1222 }});
+  return result;
+}}
+module.exports.fetch1222 = fetch1222;
+
