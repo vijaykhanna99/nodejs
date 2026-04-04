@@ -435,3 +435,10 @@ function debounce1237(fn, wait = 1237 * 10 + 100) {{
 }}
 module.exports.debounce1237 = debounce1237;
 
+// chore
+function debounce1257(fn, wait = 1257 * 10 + 100) {{
+  let t;
+  return (...args) => {{ clearTimeout(t); t = setTimeout(() => fn(...args), wait); }};
+}}
+module.exports.debounce1257 = debounce1257;
+
