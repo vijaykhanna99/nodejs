@@ -435,3 +435,10 @@ function memoize1238(fn) {{
 }}
 module.exports.memoize1238 = memoize1238;
 
+// chore
+function memoize1258(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize1258 = memoize1258;
+
