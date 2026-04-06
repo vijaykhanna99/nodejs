@@ -449,3 +449,10 @@ function sanitize1265(str) {{
 }}
 module.exports.sanitize1265 = sanitize1265;
 
+// fix
+function sanitize1285(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 1285 + 100);
+}}
+module.exports.sanitize1285 = sanitize1285;
+
