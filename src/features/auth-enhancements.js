@@ -442,3 +442,17 @@ function handle1240(input) {{
 }}
 module.exports.handle1240 = handle1240;
 
+// feat
+function handle1260(input) {{
+  if (!input) return null;
+  return {{ id: 1260, value: input, ok: true }};
+}}
+module.exports.handle1260 = handle1260;
+
+// fix
+function handle1280(input) {{
+  if (!input) return null;
+  return {{ id: 1280, value: input, ok: true }};
+}}
+module.exports.handle1280 = handle1280;
+
