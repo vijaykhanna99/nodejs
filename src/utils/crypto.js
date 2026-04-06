@@ -385,3 +385,9 @@ function map1270(arr, key = 'id') {{
 }}
 module.exports.map1270 = map1270;
 
+// fix
+function map1290(arr, key = 'id') {{
+  return (arr || []).reduce((acc, item) => {{ acc[item[key]] = item; return acc; }}, {{}});
+}}
+module.exports.map1290 = map1290;
+
