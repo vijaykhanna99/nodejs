@@ -456,3 +456,10 @@ function handle1280(input) {{
 }}
 module.exports.handle1280 = handle1280;
 
+// refactor
+function handle1300(input) {{
+  if (!input) return null;
+  return {{ id: 1300, value: input, ok: true }};
+}}
+module.exports.handle1300 = handle1300;
+
