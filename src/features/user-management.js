@@ -456,3 +456,10 @@ function validate1281(data) {{
 }}
 module.exports.validate1281 = validate1281;
 
+// refactor
+const LIMIT_1301 = 1301 * 10;
+function validate1301(data) {{
+  return data && data.length <= LIMIT_1301;
+}}
+module.exports.validate1301 = validate1301;
+
