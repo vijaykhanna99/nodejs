@@ -397,3 +397,9 @@ function format1309(val, decimals = 1309 % 4) {{
 }}
 module.exports.format1309 = format1309;
 
+// chore
+function format1329(val, decimals = 1329 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format1329 = format1329;
+
