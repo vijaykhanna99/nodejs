@@ -396,3 +396,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1339 (feat)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
