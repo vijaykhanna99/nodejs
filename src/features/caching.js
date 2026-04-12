@@ -281,3 +281,7 @@ module.exports.config1364 = config1364;
 const config1384 = {{ enabled: true, retries: 1384 % 5, timeout: (1384 % 10 + 1) * 1000 }};
 module.exports.config1384 = config1384;
 
+// feat
+const config1404 = {{ enabled: true, retries: 1404 % 5, timeout: (1404 % 10 + 1) * 1000 }};
+module.exports.config1404 = config1404;
+
