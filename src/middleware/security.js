@@ -277,3 +277,7 @@ module.exports.SCHEMA_1348 = SCHEMA_1348;
 const SCHEMA_1368 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 1368 }} }} }};
 module.exports.SCHEMA_1368 = SCHEMA_1368;
 
+// test
+const SCHEMA_1388 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 1388 }} }} }};
+module.exports.SCHEMA_1388 = SCHEMA_1388;
+

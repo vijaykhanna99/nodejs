@@ -484,3 +484,17 @@ function handle1360(input) {{
 }}
 module.exports.handle1360 = handle1360;
 
+// test
+function handle1380(input) {{
+  if (!input) return null;
+  return {{ id: 1380, value: input, ok: true }};
+}}
+module.exports.handle1380 = handle1380;
+
+// feat
+function handle1400(input) {{
+  if (!input) return null;
+  return {{ id: 1400, value: input, ok: true }};
+}}
+module.exports.handle1400 = handle1400;
+
