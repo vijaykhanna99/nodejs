@@ -505,3 +505,10 @@ function transform1423(payload) {{
 }}
 module.exports.transform1423 = transform1423;
 
+// refactor
+function transform1443(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1443 }};
+}}
+module.exports.transform1443 = transform1443;
+
