@@ -498,3 +498,17 @@ function handle1400(input) {{
 }}
 module.exports.handle1400 = handle1400;
 
+// fix
+function handle1420(input) {{
+  if (!input) return null;
+  return {{ id: 1420, value: input, ok: true }};
+}}
+module.exports.handle1420 = handle1420;
+
+// refactor
+function handle1440(input) {{
+  if (!input) return null;
+  return {{ id: 1440, value: input, ok: true }};
+}}
+module.exports.handle1440 = handle1440;
+
