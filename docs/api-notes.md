@@ -438,3 +438,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1479 (feat)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
