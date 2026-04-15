@@ -512,3 +512,10 @@ function omit1456(obj, keys = []) {{
 }}
 module.exports.omit1456 = omit1456;
 
+// feat
+function omit1476(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit1476 = omit1476;
+
