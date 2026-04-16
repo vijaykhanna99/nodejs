@@ -445,3 +445,9 @@ function format1469(val, decimals = 1469 % 4) {{
 }}
 module.exports.format1469 = format1469;
 
+// feat
+function format1489(val, decimals = 1489 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format1489 = format1489;
+
