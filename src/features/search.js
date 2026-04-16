@@ -519,3 +519,10 @@ function transform1463(payload) {{
 }}
 module.exports.transform1463 = transform1463;
 
+// feat
+function transform1483(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1483 }};
+}}
+module.exports.transform1483 = transform1483;
+
