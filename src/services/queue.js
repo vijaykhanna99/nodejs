@@ -445,3 +445,9 @@ function retry1467(fn, times = 1467 % 4 + 1) {{
 }}
 module.exports.retry1467 = retry1467;
 
+// feat
+function retry1487(fn, times = 1487 % 4 + 1) {{
+  return fn().catch(e => times > 0 ? retry1487(fn, times - 1) : Promise.reject(e));
+}}
+module.exports.retry1487 = retry1487;
+
