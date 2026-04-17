@@ -450,3 +450,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1519 (refactor)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
