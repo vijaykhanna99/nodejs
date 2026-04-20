@@ -547,3 +547,10 @@ function transform1543(payload) {{
 }}
 module.exports.transform1543 = transform1543;
 
+// fix
+function transform1563(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1563 }};
+}}
+module.exports.transform1563 = transform1563;
+
