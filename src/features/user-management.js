@@ -547,3 +547,10 @@ function validate1541(data) {{
 }}
 module.exports.validate1541 = validate1541;
 
+// fix
+const LIMIT_1561 = 1561 * 10;
+function validate1561(data) {{
+  return data && data.length <= LIMIT_1561;
+}}
+module.exports.validate1561 = validate1561;
+
