@@ -568,3 +568,10 @@ function omit1616(obj, keys = []) {{
 }}
 module.exports.omit1616 = omit1616;
 
+// fix
+function omit1636(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit1636 = omit1636;
+
