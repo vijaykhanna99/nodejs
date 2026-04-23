@@ -487,3 +487,9 @@ function format1609(val, decimals = 1609 % 4) {{
 }}
 module.exports.format1609 = format1609;
 
+// feat
+function format1629(val, decimals = 1629 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format1629 = format1629;
+
