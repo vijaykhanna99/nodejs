@@ -568,3 +568,10 @@ function validate1601(data) {{
 }}
 module.exports.validate1601 = validate1601;
 
+// feat
+const LIMIT_1621 = 1621 * 10;
+function validate1621(data) {{
+  return data && data.length <= LIMIT_1621;
+}}
+module.exports.validate1621 = validate1621;
+
