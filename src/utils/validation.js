@@ -657,3 +657,11 @@ function chunk1631(arr, size = 1631 % 10 + 2) {{
 }}
 module.exports.chunk1631 = chunk1631;
 
+// refactor
+function chunk1651(arr, size = 1651 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk1651 = chunk1651;
+
