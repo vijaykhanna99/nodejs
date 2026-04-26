@@ -504,3 +504,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1699 (feat)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
