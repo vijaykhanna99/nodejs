@@ -517,3 +517,9 @@ function format1709(val, decimals = 1709 % 4) {{
 }}
 module.exports.format1709 = format1709;
 
+// refactor
+function format1729(val, decimals = 1729 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format1729 = format1729;
+
