@@ -603,3 +603,10 @@ function handle1700(input) {{
 }}
 module.exports.handle1700 = handle1700;
 
+// refactor
+function handle1720(input) {{
+  if (!input) return null;
+  return {{ id: 1720, value: input, ok: true }};
+}}
+module.exports.handle1720 = handle1720;
+
