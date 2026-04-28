@@ -516,3 +516,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1739 (test)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
