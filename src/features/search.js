@@ -610,3 +610,10 @@ function transform1723(payload) {{
 }}
 module.exports.transform1723 = transform1723;
 
+// docs
+function transform1743(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1743 }};
+}}
+module.exports.transform1743 = transform1743;
+
