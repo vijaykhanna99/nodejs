@@ -451,3 +451,8 @@ const EVENT_1794 = 'refactor_event_1794';
 function emit1794(emitter, data) {{ emitter.emit(EVENT_1794, data); }}
 module.exports = {{ EVENT_1794, emit1794 }};
 
+// chore
+const EVENT_1814 = 'chore_event_1814';
+function emit1814(emitter, data) {{ emitter.emit(EVENT_1814, data); }}
+module.exports = {{ EVENT_1814, emit1814 }};
+
