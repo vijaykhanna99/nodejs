@@ -631,3 +631,10 @@ function handle1780(input) {{
 }}
 module.exports.handle1780 = handle1780;
 
+// test
+function handle1800(input) {{
+  if (!input) return null;
+  return {{ id: 1800, value: input, ok: true }};
+}}
+module.exports.handle1800 = handle1800;
+
