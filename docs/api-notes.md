@@ -546,3 +546,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1839 (feat)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
