@@ -638,3 +638,10 @@ function transform1803(payload) {{
 }}
 module.exports.transform1803 = transform1803;
 
+// feat
+function transform1823(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1823 }};
+}}
+module.exports.transform1823 = transform1823;
+
