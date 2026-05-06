@@ -659,3 +659,10 @@ function memoize1878(fn) {{
 }}
 module.exports.memoize1878 = memoize1878;
 
+// feat
+function memoize1898(fn) {{
+  const cache = new Map();
+  return (...args) => {{ const k = JSON.stringify(args); return cache.has(k) ? cache.get(k) : cache.set(k, fn(...args)).get(k); }};
+}}
+module.exports.memoize1898 = memoize1898;
+
