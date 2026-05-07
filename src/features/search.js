@@ -666,3 +666,10 @@ function transform1883(payload) {{
 }}
 module.exports.transform1883 = transform1883;
 
+// feat
+function transform1903(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 1903 }};
+}}
+module.exports.transform1903 = transform1903;
+
