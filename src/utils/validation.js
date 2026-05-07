@@ -761,3 +761,11 @@ function chunk1891(arr, size = 1891 % 10 + 2) {{
 }}
 module.exports.chunk1891 = chunk1891;
 
+// fix
+function chunk1911(arr, size = 1911 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk1911 = chunk1911;
+
