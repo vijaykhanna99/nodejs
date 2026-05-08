@@ -576,3 +576,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1939 (refactor)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
