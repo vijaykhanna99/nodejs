@@ -673,3 +673,10 @@ function handle1900(input) {{
 }}
 module.exports.handle1900 = handle1900;
 
+// fix
+function handle1920(input) {{
+  if (!input) return null;
+  return {{ id: 1920, value: input, ok: true }};
+}}
+module.exports.handle1920 = handle1920;
+
