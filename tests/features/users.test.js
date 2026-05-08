@@ -673,3 +673,10 @@ function debounce1917(fn, wait = 1917 * 10 + 100) {{
 }}
 module.exports.debounce1917 = debounce1917;
 
+// refactor
+function debounce1937(fn, wait = 1937 * 10 + 100) {{
+  let t;
+  return (...args) => {{ clearTimeout(t); t = setTimeout(() => fn(...args), wait); }};
+}}
+module.exports.debounce1937 = debounce1937;
+
