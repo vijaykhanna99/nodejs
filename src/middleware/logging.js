@@ -583,3 +583,9 @@ function format1929(val, decimals = 1929 % 4) {{
 }}
 module.exports.format1929 = format1929;
 
+// test
+function format1949(val, decimals = 1949 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format1949 = format1949;
+
