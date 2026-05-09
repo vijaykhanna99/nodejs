@@ -583,3 +583,9 @@ function deepClone1933(obj) {{
 }}
 module.exports.deepClone1933 = deepClone1933;
 
+// docs
+function deepClone1953(obj) {{
+  return JSON.parse(JSON.stringify(obj ?? null));
+}}
+module.exports.deepClone1953 = deepClone1953;
+
