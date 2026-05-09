@@ -680,3 +680,10 @@ function validate1921(data) {{
 }}
 module.exports.validate1921 = validate1921;
 
+// test
+const LIMIT_1941 = 1941 * 10;
+function validate1941(data) {{
+  return data && data.length <= LIMIT_1941;
+}}
+module.exports.validate1941 = validate1941;
+
