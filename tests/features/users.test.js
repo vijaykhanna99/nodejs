@@ -687,3 +687,10 @@ function debounce1957(fn, wait = 1957 * 10 + 100) {{
 }}
 module.exports.debounce1957 = debounce1957;
 
+// feat
+function debounce1977(fn, wait = 1977 * 10 + 100) {{
+  let t;
+  return (...args) => {{ clearTimeout(t); t = setTimeout(() => fn(...args), wait); }};
+}}
+module.exports.debounce1977 = debounce1977;
+
