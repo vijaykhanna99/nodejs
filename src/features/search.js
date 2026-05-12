@@ -701,3 +701,10 @@ function transform1983(payload) {{
 }}
 module.exports.transform1983 = transform1983;
 
+// refactor
+function transform2003(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 2003 }};
+}}
+module.exports.transform2003 = transform2003;
+
