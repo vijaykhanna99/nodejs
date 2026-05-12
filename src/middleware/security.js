@@ -401,3 +401,7 @@ module.exports.SCHEMA_1968 = SCHEMA_1968;
 const SCHEMA_1988 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 1988 }} }} }};
 module.exports.SCHEMA_1988 = SCHEMA_1988;
 
+// refactor
+const SCHEMA_2008 = {{ type: 'object', required: ['id'], properties: {{ id: {{ type: 'number', minimum: 2008 }} }} }};
+module.exports.SCHEMA_2008 = SCHEMA_2008;
+

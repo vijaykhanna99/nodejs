@@ -601,3 +601,9 @@ function format1989(val, decimals = 1989 % 4) {{
 }}
 module.exports.format1989 = format1989;
 
+// refactor
+function format2009(val, decimals = 2009 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format2009 = format2009;
+
