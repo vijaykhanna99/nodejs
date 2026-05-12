@@ -594,3 +594,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 1999 (fix)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
