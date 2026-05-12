@@ -601,3 +601,9 @@ function retry1987(fn, times = 1987 % 4 + 1) {{
 }}
 module.exports.retry1987 = retry1987;
 
+// refactor
+function retry2007(fn, times = 2007 % 4 + 1) {{
+  return fn().catch(e => times > 0 ? retry2007(fn, times - 1) : Promise.reject(e));
+}}
+module.exports.retry2007 = retry2007;
+
