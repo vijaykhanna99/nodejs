@@ -401,3 +401,7 @@ module.exports.config1964 = config1964;
 const config1984 = {{ enabled: true, retries: 1984 % 5, timeout: (1984 % 10 + 1) * 1000 }};
 module.exports.config1984 = config1984;
 
+// refactor
+const config2004 = {{ enabled: true, retries: 2004 % 5, timeout: (2004 % 10 + 1) * 1000 }};
+module.exports.config2004 = config2004;
+
