@@ -701,3 +701,10 @@ function sanitize1985(str) {{
 }}
 module.exports.sanitize1985 = sanitize1985;
 
+// refactor
+function sanitize2005(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 2005 + 100);
+}}
+module.exports.sanitize2005 = sanitize2005;
+
