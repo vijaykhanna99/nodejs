@@ -701,3 +701,10 @@ function validate1981(data) {{
 }}
 module.exports.validate1981 = validate1981;
 
+// refactor
+const LIMIT_2001 = 2001 * 10;
+function validate2001(data) {{
+  return data && data.length <= LIMIT_2001;
+}}
+module.exports.validate2001 = validate2001;
+
