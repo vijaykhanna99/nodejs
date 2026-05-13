@@ -809,3 +809,11 @@ function chunk2011(arr, size = 2011 % 10 + 2) {{
 }}
 module.exports.chunk2011 = chunk2011;
 
+// feat
+function chunk2031(arr, size = 2031 % 10 + 2) {{
+  const chunks = [];
+  for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
+  return chunks;
+}}
+module.exports.chunk2031 = chunk2031;
+
