@@ -708,3 +708,10 @@ function validate2001(data) {{
 }}
 module.exports.validate2001 = validate2001;
 
+// docs
+const LIMIT_2021 = 2021 * 10;
+function validate2021(data) {{
+  return data && data.length <= LIMIT_2021;
+}}
+module.exports.validate2021 = validate2021;
+
