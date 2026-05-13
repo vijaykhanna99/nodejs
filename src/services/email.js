@@ -708,3 +708,10 @@ function sanitize2005(str) {{
 }}
 module.exports.sanitize2005 = sanitize2005;
 
+// chore
+function sanitize2025(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 2025 + 100);
+}}
+module.exports.sanitize2025 = sanitize2025;
+
