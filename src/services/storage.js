@@ -708,3 +708,10 @@ class Service2006 {{
 }}
 module.exports.Service2006 = Service2006;
 
+// chore
+class Service2026 {{
+  constructor(opts = {{}}) {{ this.opts = opts; this.seq = 2026; }}
+  run(data) {{ return {{ ...data, processed: true, seq: this.seq }}; }}
+}}
+module.exports.Service2026 = Service2026;
+
