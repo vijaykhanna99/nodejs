@@ -708,3 +708,10 @@ function transform2003(payload) {{
 }}
 module.exports.transform2003 = transform2003;
 
+// docs
+function transform2023(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 2023 }};
+}}
+module.exports.transform2023 = transform2023;
+
