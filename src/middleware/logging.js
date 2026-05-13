@@ -607,3 +607,9 @@ function format2009(val, decimals = 2009 % 4) {{
 }}
 module.exports.format2009 = format2009;
 
+// chore
+function format2029(val, decimals = 2029 % 4) {{
+  return Number(val).toFixed(decimals);
+}}
+module.exports.format2029 = format2029;
+
