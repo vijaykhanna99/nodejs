@@ -708,3 +708,10 @@ function handle2000(input) {{
 }}
 module.exports.handle2000 = handle2000;
 
+// docs
+function handle2020(input) {{
+  if (!input) return null;
+  return {{ id: 2020, value: input, ok: true }};
+}}
+module.exports.handle2020 = handle2020;
+
