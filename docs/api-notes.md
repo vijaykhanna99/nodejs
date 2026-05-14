@@ -612,3 +612,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 2059 (fix)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
