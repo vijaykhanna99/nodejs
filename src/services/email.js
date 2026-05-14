@@ -715,3 +715,10 @@ function sanitize2025(str) {{
 }}
 module.exports.sanitize2025 = sanitize2025;
 
+// feat
+function sanitize2045(str) {{
+  if (typeof str !== 'string') return '';
+  return str.replace(/[<>"']/g, '').slice(0, 2045 + 100);
+}}
+module.exports.sanitize2045 = sanitize2045;
+
