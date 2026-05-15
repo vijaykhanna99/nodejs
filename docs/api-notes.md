@@ -618,3 +618,9 @@
 - Cleaned up unused imports
 - Normalized file endings
 
+## Chore 2079 (refactor)
+
+- Updated dependency version
+- Cleaned up unused imports
+- Normalized file endings
+
