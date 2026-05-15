@@ -722,3 +722,10 @@ function omit2056(obj, keys = []) {{
 }}
 module.exports.omit2056 = omit2056;
 
+// refactor
+function omit2076(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit2076 = omit2076;
+
