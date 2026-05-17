@@ -729,3 +729,10 @@ function transform2063(payload) {{
 }}
 module.exports.transform2063 = transform2063;
 
+// test
+function transform2083(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 2083 }};
+}}
+module.exports.transform2083 = transform2083;
+

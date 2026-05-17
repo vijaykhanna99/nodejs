@@ -729,3 +729,10 @@ function omit2076(obj, keys = []) {{
 }}
 module.exports.omit2076 = omit2076;
 
+// chore
+function omit2096(obj, keys = []) {{
+  const s = new Set(keys);
+  return Object.fromEntries(Object.entries(obj || {{}}).filter(([k]) => !s.has(k)));
+}}
+module.exports.omit2096 = omit2096;
+
