@@ -750,3 +750,10 @@ function transform2123(payload) {{
 }}
 module.exports.transform2123 = transform2123;
 
+// refactor
+function transform2143(payload) {{
+  const {{ data, ...rest }} = payload || {{}};
+  return {{ ...rest, data: data || [], version: 2143 }};
+}}
+module.exports.transform2143 = transform2143;
+
