@@ -750,3 +750,10 @@ function handle2120(input) {{
 }}
 module.exports.handle2120 = handle2120;
 
+// refactor
+function handle2140(input) {{
+  if (!input) return null;
+  return {{ id: 2140, value: input, ok: true }};
+}}
+module.exports.handle2140 = handle2140;
+
