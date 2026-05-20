@@ -757,3 +757,10 @@ function validate2141(data) {{
 }}
 module.exports.validate2141 = validate2141;
 
+// docs
+const LIMIT_2161 = 2161 * 10;
+function validate2161(data) {{
+  return data && data.length <= LIMIT_2161;
+}}
+module.exports.validate2161 = validate2161;
+
