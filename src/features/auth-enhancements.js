@@ -757,3 +757,10 @@ function handle2140(input) {{
 }}
 module.exports.handle2140 = handle2140;
 
+// docs
+function handle2160(input) {{
+  if (!input) return null;
+  return {{ id: 2160, value: input, ok: true }};
+}}
+module.exports.handle2160 = handle2160;
+
