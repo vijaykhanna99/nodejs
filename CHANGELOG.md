@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-06-01]
+
+### Added
+- `.env.example` with all documented environment variables
+- `httpStatus.js` — centralized HTTP status code constants
+- `memCache.js` — in-memory TTL cache service with auto-expiry
+- `timing.js` middleware — sets `X-Response-Time` response header
+- `slugify.js` — URL-safe slug generator and unslugify utility
+- `AppError.js` — structured custom error class hierarchy
+- `envValidator.js` — fail-fast startup environment validator
+- `objectHelpers.js` — pick, omit, flatten and deepMerge utilities
+- `arrayHelpers.js` — chunk, flattenDeep, unique, groupBy, shuffle
+- `funcHelpers.js` — debounce, throttle, memoize, once utilities
+- `promisePool.js` — concurrency-limited async task executor
+- `base64.js` — encode/decode with URL-safe and object variants
+- `eventBus.js` — singleton EventBus for decoupled module events
+- `metricsController.js` + `/metrics` route for uptime and memory stats
+- `etag.js` middleware — ETag support for conditional GET requests
+- `dateHelper.js` — timeAgo, addDays, diffInDays, formatDate utilities
+- `bodyLimit.js` middleware — configurable request body size limiter
+- `deepDiff.js` — deep object diff to detect nested changes
+- `compression.js` middleware — gzip and brotli response compression
+
 ## [Unreleased]
 
 ### Added
